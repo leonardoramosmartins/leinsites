@@ -1,0 +1,239 @@
+:root {
+    --font-step--2: clamp(0.78rem, calc(0.78rem + 0.13vw), 0.84rem);
+    --font-step--1: clamp(0.94rem, calc(0.79rem + 0.38vw), 1.13rem);
+    --font-step-0: clamp(1.13rem, calc(0.83rem + 0.50vw), 1.5rem);
+    --font-step-1: clamp(1.13rem, calc(0.83rem + 1.3vw), 2rem);
+    --font-step-2: clamp(1.62rem, calc(0.78rem + 2.09vw), 2.67rem);
+    --font-step-3: clamp(1.94rem, calc(0.66rem + 3.22vw), 3.55rem);
+    --font-step-4: clamp(2.33rem, calc(0.41rem + 4.81vw), 4.74rem);
+    --font-step-5: clamp(2.8rem, calc(-0.01rem + 7.03vw), 6.31rem);
+    --font-step-6: clamp(1.7rem, calc(-0.66rem + 6.22vw), 6.55rem);
+}
+
+@import url('https://fonts.googleapis.com/css2? family= Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200; 1.300;1.400;1.500;1.600;1.700;1.800;1.900 & família= Montserrat:ital,wght@1.900 & display=swap');
+
+
+.sites {
+    display: flex;
+    align-items: center;
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 28px;
+    gap: 28px;
+    box-shadow: 0 4px 24px rgba(0, 30, 100, 0.09);
+    margin-top: 40px;
+    border-radius: 16px;
+    background-color: #fff;
+    border-left: 5px solid #0057d9;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sites:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 36px rgba(0, 30, 100, 0.16);
+}
+
+.sites-body {
+    flex: 1;
+}
+
+.sites-title {
+    color: #003da5;
+    font-size: var(--font-step-1);
+    font-weight: 800;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.sites-title::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: linear-gradient(to right, #0057d9, #0099ff);
+    border-radius: 2px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+}
+
+.sites p {
+    font-size: var(--font-step--1);
+    color: #555;
+    font-weight: 500;
+    line-height: 1.75;
+}
+
+.sites img {
+    width: 240px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+    flex-shrink: 0;
+}
+
+
+
+.botao {
+    font-size: var(--font-step--1);
+    border: none;
+    background: linear-gradient(135deg, #003da5 0%, #0099ff 100%);
+    padding: 12px 22px;
+    color: #fff;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 700;
+    align-self: center;
+    flex-shrink: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 57, 165, 0.3);
+    white-space: nowrap;
+}
+
+.botao:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 57, 165, 0.45);
+    background: linear-gradient(135deg, #0050d0 0%, #00b8ff 100%);
+    color: #fff;
+}
+
+@media(max-width:1000px) {
+    .site{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .site img {
+        width: 100%;
+        display: block;
+        margin: 0 auto;
+        height: 250px;
+        width: 250px;
+    }
+
+    .sites {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .sites img {
+        width: 70%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .sites-title::after {
+        margin: 6px auto 12px;
+    }
+
+    .botao {
+        margin-top: 8px;
+    }
+
+    .site1{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .site1 img {
+        width: 100%;
+        display: block;
+        margin: 0 auto; /* Centraliza a logo horizontalmente */
+        height: 400px;
+        width: 400px;
+    }
+}
+
+@media(max-width:500px) {
+    .site{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .site img {
+        display: block;
+        margin: 0 auto;
+        height: 200px;
+        width: 200px;
+    }
+
+    .sites {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .sites img {
+        width: 85%;
+        height: auto;
+    }
+
+    .botao {
+        margin-top: 8px;
+    }
+
+    .site1{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .site1 img {
+        display: block;
+        margin: 0 auto; /* Centraliza a logo horizontalmente */
+        height: 200px;
+        width: 200px;
+    }
+}
+
+@media(max-width:288px) {
+    .site{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .site img {
+        display: block;
+        margin: 0 auto; /* Centraliza a logo horizontalmente */
+        height: 140px;
+        width: 140px;
+    }
+
+    .sites{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .sites img {
+        display: block;
+        margin: 0 auto; /* Centraliza a logo horizontalmente */
+        height: 140px;
+        width: 140px;
+    }
+    .botao {
+        margin-top: 5%;
+    }
+
+    .site1{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .site1 img {
+        display: block;
+        margin: 0 auto; /* Centraliza a logo horizontalmente */
+        height: 140px;
+        width: 140px;
+    }
+
+    
+
+}
+
